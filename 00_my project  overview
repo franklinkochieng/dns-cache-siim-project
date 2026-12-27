@@ -9,8 +9,8 @@ When you visit a website (like `google.com`), your computer looks up its IP addr
 
 ## Files Included
 - `dns_cache_simulator.py` — The Python program (runs all tests and makes the graph).
-- `ttl_sweep_results.csv` — Table showing hit rate and lookup time for each TTL.
-- `lru_results.csv` — Table showing what happens when the cache size is limited.
+- `ttl_sweep_results` — Table showing hit rate and lookup time for each TTL.
+- `lru_results` — Table showing what happens when the cache size is limited.
 - `hit_rate_vs_ttl.png` — Graph of Hit Rate vs. TTL.
 
 ## Hand-Checked Test (TTL = 300 s)
