@@ -1,6 +1,6 @@
 FEE3/7199/2026 : CS: OVERVIEW
 
-## What is this?
+## What my project is about 
 When you visit a website (like `google.com`), your computer looks up its IP address using DNS.
 - **Cache Miss (Slow: 50 ms):** Your computer doesn't remember the address, so it asks a DNS server.
 - **Cache Hit (Fast: 2 ms):** Your computer remembers the address and uses it immediately.
